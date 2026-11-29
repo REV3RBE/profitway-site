@@ -30,7 +30,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* ============ LOADER ============ */
 #loader{position:fixed;inset:0;z-index:1000;background:#000;display:grid;place-items:center;transition:opacity .9s var(--ease),visibility .9s}
 #loader.done{opacity:0;visibility:hidden}
-.loader-icon{width:34px;height:auto;opacity:0;animation:loaderIn 1.2s var(--ease) .2s forwards, glow 2.4s ease-in-out 1s infinite}
+.loader-icon{width:68px;height:auto;opacity:0;animation:loaderIn 1.2s var(--ease) .2s forwards, glow 2.4s ease-in-out 1s infinite}
 #loader.done .loader-icon{transform:scale(.85);transition:transform .9s var(--ease)}
 @keyframes loaderIn{from{opacity:0;transform:scale(.8);filter:blur(6px)}to{opacity:1;transform:scale(1);filter:blur(0) drop-shadow(0 0 6px rgba(255,255,255,.35))}}
 @keyframes glow{
