@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProfitWay - Estratégias Consistentes</title>
+<meta name="description" content="Estratégias de day trade para mini índice (WIN) e mini dólar (WDO) com regras objetivas, backtest de mais de um ano e robôs prontos para o Profit.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="ProfitWay - Estratégias Consistentes">
+<meta property="og:description" content="Regras claras, testadas e prontas para operar no Profit.">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- ============ PAGELOAD ============ -->
+<div id="loader" aria-hidden="true">
+  <img src="assets/icon.svg" alt="" class="loader-icon">
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#topo" class="nav-logo" aria-label="ProfitWay, início"><img src="assets/logo.png" alt="ProfitWay"></a>
+  <nav class="nav-links" aria-label="Seções">
+    <a href="#estrategias">Estratégias</a>
+    <a href="#metodo">Método</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#planos">Planos</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a href="#planos" class="btn btn-light btn-sm magnetic"><span>Quero acesso</span></a>
+  <button class="nav-burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#estrategias">Estratégias</a><a href="#metodo">Método</a><a href="#sobre">Sobre</a><a href="#planos">Planos</a><a href="#faq">FAQ</a>
+</div>
+
+<main id="topo">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-spot" aria-hidden="true"></div>
+  <div class="hero-lines" aria-hidden="true">
+    <i style="--x:14%;--y:30%;--h:180px;--d:0s"></i>
+    <i style="--x:86%;--y:22%;--h:220px;--d:1.4s"></i>
+    <i style="--x:24%;--y:62%;--h:140px;--d:2.2s"></i>
+    <i style="--x:76%;--y:58%;--h:160px;--d:.7s"></i>
+    <b style="--x:18%;--y:44%;--w:200px;--d:1s"></b>
+    <b style="--x:66%;--y:40%;--w:240px;--d:2.6s"></b>
+  </div>
+
+  <div class="chip chip-a parallax" data-speed="0.25" aria-hidden="true">
+    <span class="chip-ic"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8" /><path d="M14 7h6v6"/></svg></span>
+    <em>Alvo</em>
+  </div>
+  <div class="chip chip-b parallax" data-speed="0.4" aria-hidden="true">
+    <span class="chip-ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 12h14"/></svg></span>
+    <em>Sinal</em>
+  </div>
+
+  <div class="hero-inner">
+    <a href="#estrategias" class="pill reveal" data-delay="0"><span class="pill-tag">Novo</span> WIN e WDO prontos para o Profit <span class="arrow">→</span></a>
+    <h1 class="hero-title metal split">Estratégias<br>Consistentes.</h1>
+    <p class="hero-sub reveal" data-delay="300">Regras objetivas, testadas em mais de um ano de pregões e entregues com robô, regra de coloração e manual. Sem achismo, sem promessa mágica: <strong>processo</strong>.</p>
+    <div class="hero-cta reveal" data-delay="450">
+      <a href="#planos" class="btn btn-light magnetic"><span>Escolher estratégia</span></a>
+      <a href="#estrategias" class="btn btn-ghost magnetic"><span>Ver os números</span></a>
+    </div>
+    <div class="brand-mini reveal" data-delay="550"><img src="assets/icon.svg" alt=""> ProfitWay</div>
+  </div>
+
+  <!-- painel interativo -->
+  <div class="panel-wrap reveal" data-delay="650">
+    <div class="panel tilt-soft" id="heroPanel">
+      <div class="panel-top">
+        <div class="tabs" role="tablist">
+          <span class="tabs-pill" aria-hidden="true"></span>
+          <button role="tab" class="tab active" data-i="0">WIN Abertura</button>
+          <button role="tab" class="tab" data-i="1">MME 9×21</button>
+          <button role="tab" class="tab" data-i="2">WDO V4</button>
+        </div>
+        <span class="panel-live"><i></i> backtest</span>
+      </div>
+      <div class="panel-body">
+        <div class="panel-stats">
+          <div><small>Acerto</small><strong data-k="acerto">67%</strong></div>
+          <div><small>Operações</small><strong data-k="ops">153</strong></div>
+          <div><small>Resultado / contrato</small><strong data-k="res">+8.829 pts</strong></div>
+          <div><small>Período</small><strong data-k="per">12 meses</strong></div>
+        </div>
+        <div class="chart-box">
+          <canvas id="heroChart" aria-label="Curva ilustrativa da estratégia"></canvas>
+          <div class="chart-tip" id="chartTip"><span class="tip-t">Operação 42</span><span class="tip-v">Alvo atingido</span></div>
+          <span class="chart-note">curva ilustrativa · números ao lado são do backtest</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TICKER ============ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Mini Índice</span><i>◆</i><span>Mini Dólar</span><i>◆</i><span>1 operação por dia</span><i>◆</i><span>OCO automático</span><i>◆</i><span>Robôs NTSL</span><i>◆</i><span>Backtest de 13 meses</span><i>◆</i><span>Regras objetivas</span><i>◆</i><span>Gestão de risco</span><i>◆</i>
+    <span>Mini Índice</span><i>◆</i><span>Mini Dólar</span><i>◆</i><span>1 operação por dia</span><i>◆</i><span>OCO automático</span><i>◆</i><span>Robôs NTSL</span><i>◆</i><span>Backtest de 13 meses</span><i>◆</i><span>Regras objetivas</span><i>◆</i><span>Gestão de risco</span><i>◆</i>
+  </div>
+</div>
+
+<!-- ============ PROBLEMA ============ -->
+<section class="section manifesto">
+  <p class="eyebrow reveal">01 — Por que ProfitWay</p>
+  <h2 class="manifesto-text words">A maioria perde no day trade não por falta de indicador, mas por falta de <em>regra</em>. Entra por impulso, mexe no stop, opera o dia inteiro. A ProfitWay troca isso por um plano: <em>onde entrar, onde sair e quando parar.</em></h2>
+  <div class="pains">
+    <article class="pain reveal"><span>✕</span><p>Operar no feeling e mudar de setup toda semana</p></article>
+    <article class="pain reveal" data-delay="100"><span>✕</span><p>Overtrading: devolver no fim do dia o que ganhou de manhã</p></article>
+    <article class="pain reveal" data-delay="200"><span>✕</span><p>Estratégia “milagrosa” sem nenhum teste por trás</p></article>
+  </div>
+</section>
+
+<!-- ============ ESTRATÉGIAS ============ -->
+<section class="section" id="estrategias">
+  <div class="sec-head">
+    <p class="eyebrow reveal">02 — As estratégias</p>
+    <h2 class="sec-title metal split">Três operacionais.<br>Uma lógica: consistência.</h2>
+    <p class="sec-sub reveal">Cada estratégia tem entrada, alvo, stop e horário definidos. Todas foram testadas com dados reais de pregão e conferidas no próprio backtest do Profit.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card spot tilt reveal">
+      <div class="card-head"><span class="badge">WIN · 15 min</span><span class="card-n">01</span></div>
+      <h3>Rompimento da Abertura</h3>
+      <p>A faixa do primeiro candle de 15 min define o jogo. Entrada no primeiro fechamento fora dela, entre 9h45 e 11h. Alvo 450 e stop 750, um tiro por dia.</p>
+      <ul class="kpis">
+        <li><strong class="count" data-to="67" data-suffix="%">0</strong><small>acerto</small></li>
+        <li><strong class="count" data-to="153">0</strong><small>operações</small></li>
+        <li><strong class="count" data-to="8829" data-prefix="+">0</strong><small>pontos em 12 meses</small></li>
+      </ul>
+      <div class="spark"><svg viewBox="0 0 200 48" preserveAspectRatio="none"><path d="M0 40 L20 36 L35 38 L55 30 L70 32 L90 24 L105 27 L125 18 L140 21 L160 12 L180 14 L200 6"/></svg></div>
+      <a href="#planos" class="card-link">Ver plano <span>→</span></a>
+    </article>
+
+    <article class="card spot tilt featured reveal" data-delay="120">
+      <div class="card-head"><span class="badge badge-light">WIN · 15 min · Mais vendida</span><span class="card-n">02</span></div>
+      <h3>Cruzamento MME 9×21</h3>
+      <p>Cruzamento de médias exponenciais no 15 min, só pela manhã e a favor da abertura do dia. OCO 700/700. Inclui robô e regra de sinais para o Profit.</p>
+      <ul class="kpis">
+        <li><strong class="count" data-to="66.7" data-dec="1" data-suffix="%">0</strong><small>acerto</small></li>
+        <li><strong class="count" data-to="2.03" data-dec="2">0</strong><small>fator de lucro</small></li>
+        <li><strong class="count" data-to="12" data-suffix="/13">0</strong><small>meses positivos</small></li>
+      </ul>
+      <div class="spark"><svg viewBox="0 0 200 48" preserveAspectRatio="none"><path d="M0 42 L15 38 L30 40 L45 31 L60 28 L75 30 L95 22 L110 23 L130 16 L150 17 L170 9 L185 10 L200 3"/></svg></div>
+      <a href="#planos" class="card-link">Ver plano <span>→</span></a>
+    </article>
+
+    <article class="card spot tilt reveal" data-delay="240">
+      <div class="card-head"><span class="badge">WDO · 15 min</span><span class="card-n">03</span></div>
+      <h3>WDO V4 — Gap + Rompimento</h3>
+      <p>Rompimento da máxima ou mínima de ontem a favor do gap. Alvo 7,5, stop 2,5 e stop no zero a partir de +2,5. Risco pequeno, assimetria grande.</p>
+      <ul class="kpis">
+        <li><strong class="count" data-to="13" data-suffix="/13">0</strong><small>meses positivos</small></li>
+        <li><strong class="count" data-to="3.23" data-dec="2">0</strong><small>fator de lucro</small></li>
+        <li><strong class="count" data-to="197.5" data-dec="1" data-prefix="+">0</strong><small>pontos em 13 meses</small></li>
+      </ul>
+      <div class="spark"><svg viewBox="0 0 200 48" preserveAspectRatio="none"><path d="M0 40 L18 37 L32 34 L50 33 L65 28 L80 27 L100 22 L118 20 L135 16 L155 13 L175 10 L200 5"/></svg></div>
+      <a href="#planos" class="card-link">Ver plano <span>→</span></a>
+    </article>
+  </div>
+  <p class="fine reveal">Resultados de backtest por contrato, sem custos operacionais, com parâmetros escolhidos sobre os mesmos dados. Resultado passado não garante resultado futuro.</p>
+</section>
+
+<!-- ============ CÓDIGO ============ -->
+<section class="section code-sec">
+  <div class="code-grid">
+    <div class="code-copy">
+      <p class="eyebrow reveal">03 — Pronto para usar</p>
+      <h2 class="sec-title metal split">Do manual<br>ao robô.</h2>
+      <p class="sec-sub reveal">Você não recebe só uma ideia. Recebe a estratégia escrita em NTSL, a regra de coloração que pinta o sinal no gráfico e o passo a passo para salvar tudo no Profit.</p>
+      <ul class="checks">
+        <li class="reveal">Robô com alvo, stop e zeragem por horário</li>
+        <li class="reveal" data-delay="80">Regra de coloração com alerta sonoro</li>
+        <li class="reveal" data-delay="160">Parâmetros editáveis direto no painel</li>
+      </ul>
+    </div>
+    <div class="code-win reveal" data-delay="150">
+      <div class="code-bar"><span class="code-file">ROBO_MME9x21.ntsl</span><span class="dots"><i></i><i></i><i></i></span></div>
+      <pre class="code" id="codeBox"><code></code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MÉTODO ============ -->
+<section class="section" id="metodo">
+  <div class="sec-head center">
+    <p class="eyebrow reveal">04 — Como funciona</p>
+    <h2 class="sec-title metal split">Quatro passos.<br>Zero improviso.</h2>
+  </div>
+  <div class="steps">
+    <div class="steps-line"><span></span></div>
+    <article class="step reveal">
+      <span class="step-n">01</span>
+      <div><h3>Escolha o operacional</h3><p>Mini índice, mini dólar ou o pacote completo. Cada um com perfil de risco diferente.</p></div>
+    </article>
+    <article class="step reveal">
+      <span class="step-n">02</span>
+      <div><h3>Receba o material</h3><p>Manual em PDF com figuras, robô NTSL, regra de coloração e vídeo explicativo.</p></div>
+    </article>
+    <article class="step reveal">
+      <span class="step-n">03</span>
+      <div><h3>Configure no Profit</h3><p>Passo a passo com prints dos menus. Em poucos minutos o sinal aparece no seu gráfico.</p></div>
+    </article>
+    <article class="step reveal">
+      <span class="step-n">04</span>
+      <div><h3>Opere o plano</h3><p>Um tiro por dia, ordem OCO enviada e horário para parar. O resto é disciplina.</p></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ BENTO ============ -->
+<section class="section">
+  <div class="sec-head">
+    <p class="eyebrow reveal">05 — O que vem no pacote</p>
+    <h2 class="sec-title metal split">Tudo que você precisa.<br>Nada que você não use.</h2>
+  </div>
+  <div class="bento">
+    <div class="bento-item b-big spot reveal">
+      <div class="b-visual doc"><span></span><span></span><span></span><span class="short"></span></div>
+      <h3>Manual completo em PDF</h3>
+      <p>Regras, exemplos com gráficos reais, exceções e o que fazer em cada situação do pregão.</p>
+    </div>
+    <div class="bento-item spot reveal" data-delay="80">
+      <div class="b-ic"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 15h6"/></svg></div>
+      <h3>Robô NTSL</h3><p>Pronto para o Editor de Estratégias.</p>
+    </div>
+    <div class="bento-item spot reveal" data-delay="160">
+      <div class="b-ic"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div>
+      <h3>Regra de coloração</h3><p>Sinal pintado no candle, com alerta.</p>
+    </div>
+    <div class="bento-item spot reveal" data-delay="80">
+      <div class="b-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></div>
+      <h3>Vídeo explicativo</h3><p>A estratégia explicada cena a cena.</p>
+    </div>
+    <div class="bento-item spot reveal" data-delay="160">
+      <div class="b-ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 7 4-14 3 7h4"/></svg></div>
+      <h3>Relatório de backtest</h3><p>Mês a mês, com acertos e perdas.</p>
+    </div>
+    <div class="bento-item b-wide spot reveal" data-delay="240">
+      <div class="b-toggle">
+        <span>Modo disciplina</span>
+        <button class="switch on" aria-pressed="true" aria-label="Alternar modo disciplina"><i></i></button>
+      </div>
+      <h3>Atualizações e suporte</h3>
+      <p>Quando o mercado muda, a estratégia é retestada. Você recebe as revisões sem custo extra.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="section about" id="sobre">
+  <div class="about-bg metal-outline parallax" data-speed="-0.15" aria-hidden="true">PB</div>
+  <div class="about-grid">
+    <figure class="about-photo reveal-mask">
+      <img src="assets/pedro-basilio.jpg" alt="Pedro Basilio" loading="lazy">
+      <figcaption><span>Pedro Basilio</span><span>Fundador · ProfitWay</span></figcaption>
+    </figure>
+    <div class="about-copy">
+      <p class="eyebrow reveal">06 — Quem está por trás</p>
+      <h2 class="about-name split"><span class="metal">Pedro</span><br><span class="metal">Basilio</span><sup>®</sup></h2>
+      <p class="reveal">Trader de mini índice e mini dólar, operando no Profit. Criei a ProfitWay depois de cansar de setups que funcionavam só no vídeo do YouTube.</p>
+      <p class="reveal" data-delay="100">Cada estratégia aqui passou pelo mesmo filtro: regra escrita, teste com dados reais de pregão, conferência no backtest da plataforma e operação no dia a dia. O que não sobreviveu ao teste ficou de fora — e foram muitas.</p>
+      <blockquote class="reveal" data-delay="200">“Consistência não é acertar sempre. É fazer a mesma coisa certa todos os dias.”</blockquote>
+      <div class="about-meta reveal" data-delay="300">
+        <div><strong class="count" data-to="3">0</strong><small>operacionais validados</small></div>
+        <div><strong class="count" data-to="2000" data-prefix="+">0</strong><small>combinações testadas</small></div>
+        <div><strong class="count" data-to="13">0</strong><small>meses de backtest</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<section class="section" id="planos">
+  <div class="sec-head center">
+    <p class="eyebrow reveal">07 — Planos</p>
+    <h2 class="sec-title metal split">Escolha seu<br>caminho.</h2>
+    <div class="billing reveal">
+      <button class="bill active" data-mode="vista">À vista</button>
+      <button class="bill" data-mode="parc">12× no cartão</button>
+      <span class="bill-pill"></span>
+    </div>
+  </div>
+  <div class="plans">
+    <article class="plan spot tilt reveal">
+      <h3>Estratégia avulsa</h3>
+      <p class="plan-desc">Um operacional à sua escolha.</p>
+      <div class="price" data-vista="297" data-parc="29,70"><small>R$</small><strong>297</strong><em></em></div>
+      <ul>
+        <li>Manual em PDF</li><li>Robô NTSL + regra de coloração</li><li>Vídeo explicativo</li><li>Atualizações por 12 meses</li>
+      </ul>
+      <a href="#checkout" class="btn btn-ghost btn-block magnetic"><span>Escolher</span></a>
+    </article>
+    <article class="plan plan-hot spot tilt reveal" data-delay="120">
+      <span class="plan-flag">Melhor custo</span>
+      <h3>Pacote completo</h3>
+      <p class="plan-desc">As 3 estratégias: WIN Abertura, MME 9×21 e WDO V4.</p>
+      <div class="price" data-vista="597" data-parc="59,70"><small>R$</small><strong>597</strong><em></em></div>
+      <ul>
+        <li>Tudo da avulsa, para as 3</li><li>Planilha de acompanhamento</li><li>Grupo de alunos</li><li>Atualizações vitalícias</li>
+      </ul>
+      <a href="#checkout" class="btn btn-light btn-block magnetic"><span>Quero o pacote</span></a>
+    </article>
+    <article class="plan spot tilt reveal" data-delay="240">
+      <h3>Mentoria individual</h3>
+      <p class="plan-desc">Pacote completo + acompanhamento 1:1.</p>
+      <div class="price price-text"><strong>Sob consulta</strong></div>
+      <ul>
+        <li>4 encontros ao vivo</li><li>Configuração do Profit junto com você</li><li>Revisão das suas operações</li><li>Gestão de risco personalizada</li>
+      </ul>
+      <a href="#checkout" class="btn btn-ghost btn-block magnetic"><span>Falar com o Pedro</span></a>
+    </article>
+  </div>
+  <p class="fine center reveal">Garantia de 7 dias: não gostou, devolvemos 100% do valor.</p>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section faq-sec" id="faq">
+  <div class="faq-grid">
+    <div>
+      <p class="eyebrow reveal">08 — Dúvidas</p>
+      <h2 class="sec-title metal split">Perguntas<br>frequentes.</h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary>Preciso ter experiência com day trade?<i></i></summary><div><p>Ajuda saber enviar uma ordem no Profit. O resto está no manual: cada regra é escrita de forma objetiva, sem interpretação.</p></div></details>
+      <details class="reveal"><summary>Funciona em qual plataforma?<i></i></summary><div><p>Os robôs e as regras de coloração são escritos em NTSL, a linguagem do Profit (Nelogica), e também rodam nas versões de corretora baseadas nele.</p></div></details>
+      <details class="reveal"><summary>Quanto capital eu preciso?<i></i></summary><div><p>As estratégias são pensadas para 1 contrato. A margem depende da sua corretora. O manual traz a gestão de risco e quando aumentar a mão.</p></div></details>
+      <details class="reveal"><summary>Os resultados são garantidos?<i></i></summary><div><p>Não. Os números são de backtest com dados históricos. Mercado lateral e mudanças de volatilidade podem gerar meses negativos. Por isso cada estratégia vem com stop e horário definidos.</p></div></details>
+      <details class="reveal"><summary>Como recebo o material?<i></i></summary><div><p>Logo após a confirmação do pagamento você recebe o acesso por e-mail, com todos os arquivos para baixar.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final">
+  <div class="final-glow" aria-hidden="true"></div>
+  <img src="assets/icon.svg" alt="" class="final-icon reveal">
+  <h2 class="final-title metal split">Pare de improvisar.<br>Comece a seguir um plano.</h2>
+  <a href="#planos" class="btn btn-light btn-lg magnetic reveal" data-delay="200"><span>Quero minha estratégia</span></a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="foot-top">
+    <img src="assets/logo.png" alt="ProfitWay" class="foot-logo">
+    <nav><a href="#estrategias">Estratégias</a><a href="#metodo">Método</a><a href="#sobre">Sobre</a><a href="#planos">Planos</a><a href="#faq">FAQ</a></nav>
+    <a href="#topo" class="to-top magnetic" aria-label="Voltar ao topo"><span>↑</span></a>
+  </div>
+  <p class="disclaimer">Aviso de risco: operações em mercado futuro envolvem risco elevado e podem resultar em perdas superiores ao capital investido. Os resultados apresentados são de backtest com dados históricos, por contrato e sem custos operacionais, e não representam garantia de resultado futuro. O conteúdo da ProfitWay tem caráter exclusivamente educacional e não constitui recomendação de investimento.</p>
+  <div class="foot-bot"><span>© <span id="year">2026</span> ProfitWay</span><span>Estratégias Consistentes</span></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
