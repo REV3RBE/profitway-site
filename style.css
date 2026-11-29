@@ -401,3 +401,17 @@ body.cursor-down .cursor-ring{width:26px;height:26px;margin:-13px 0 0 -13px}
 
 /* reveal combinado com as transições próprias de cada componente */
 .reveal.reveal{transition:opacity 1s var(--ease) var(--d,0ms),filter 1s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms),border-color .4s,background .4s,box-shadow .6s var(--ease),color .4s}
+
+/* ============ SCROLLBAR ============ */
+@supports not selector(::-webkit-scrollbar){html{scrollbar-width:thin;scrollbar-color:#9a9a9a #050505}}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#050505}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#f2f2f2,#8a8a8a);border-radius:999px;border:3px solid #050505;box-shadow:0 0 8px rgba(255,255,255,.35)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#ffffff,#b5b5b5);border-width:2px}
+::-webkit-scrollbar-thumb:active{background:#fff}
+::-webkit-scrollbar-corner{background:#050505}
+::-webkit-scrollbar-button{display:none;height:0;width:0}
+/* barras internas (código, abas) */
+.code::-webkit-scrollbar,.tabs::-webkit-scrollbar{height:6px}
+.code::-webkit-scrollbar-track,.tabs::-webkit-scrollbar-track{background:transparent}
+.code::-webkit-scrollbar-thumb,.tabs::-webkit-scrollbar-thumb{border:1px solid transparent;background-clip:padding-box;background-color:#3a3a3c;background-image:none;box-shadow:none}
